@@ -1,2 +1,0 @@
-# schoolweb
-my id
